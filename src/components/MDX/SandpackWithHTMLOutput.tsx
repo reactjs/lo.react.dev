@@ -49,8 +49,13 @@ export default function formatHTML(markup) {
 const packageJSON = `
 {
   "dependencies": {
+<<<<<<< HEAD
     "react": "18.3.0-canary-6db7f4209-20231021",
     "react-dom": "18.3.0-canary-6db7f4209-20231021",
+=======
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+>>>>>>> 15653c0f9b95d6c4845e614e5bcc94c7ee2128f6
     "react-scripts": "^5.0.0",
     "html-format": "^1.1.2"
   },
