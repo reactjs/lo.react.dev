@@ -1374,8 +1374,13 @@ export default function App() {
 }
 ```
 
+<<<<<<< HEAD
 ```js src/ChatRoom.js active
 import { useState, useEffect } from 'react';
+=======
+```js {expectedErrors: {'react-compiler': [8]}} src/ChatRoom.js active
+import { useEffect } from 'react';
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 export default function ChatRoom({ roomId, createConnection }) {
   useEffect(() => {
@@ -1473,7 +1478,7 @@ export default function App() {
 ```
 
 ```js src/ChatRoom.js active
-import { useState, useEffect } from 'react';
+import { useEffect } from 'react';
 
 export default function ChatRoom({ roomId, createConnection }) {
   useEffect(() => {
@@ -1561,7 +1566,7 @@ export default function App() {
 ```
 
 ```js src/ChatRoom.js active
-import { useState, useEffect } from 'react';
+import { useEffect } from 'react';
 import {
   createEncryptedConnection,
   createUnencryptedConnection,
